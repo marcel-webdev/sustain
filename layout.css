@@ -1,0 +1,738 @@
+.hero-section {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.507) , rgba(255, 255, 255, 0)), url(Images/heroImage2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 2rem 7rem 5rem 7rem;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-logo img {
+    width: 40px;
+}
+
+.nav-logo p {
+    color: white;
+    font-size: 3rem;
+}
+
+nav ul {
+    display: flex;
+    gap: 5rem;
+}
+
+nav ul a{
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 200;
+    letter-spacing: 1px;
+}
+
+/** -- Mobile Sidebar -- **/
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 250px;
+    height: 100vh;
+    padding-top: 2rem;
+    padding-left: 2rem;
+    display: none;
+    flex-direction: column;
+    z-index: 999;
+    background-color: rgba(255, 255, 255, 0.123);
+    backdrop-filter: blur(10px);
+}
+
+.openSidebar {
+    display: none;
+}
+
+
+
+/** -- Hero Content -- **/
+
+.hero-content {
+    margin-top: 5rem;
+}
+
+.hero-text h1 {
+    font-size: 7rem;
+    width: 80%;
+    color: white;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.hero-text p {
+    color: white;
+    font-size: 1.6rem;
+    width: 50%;
+    margin-bottom: 7rem;
+    font-weight: 300;
+}
+
+.hero-btn {
+    padding: 1.5rem 3rem;
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    background-color: white;
+    color: rgb(0, 132, 255);
+    border-radius: 10px;
+}
+
+.hero-cards {
+    margin-top: 20rem;
+    display: grid;
+    grid-template-columns: 4fr 3fr 3fr;
+    gap: 2rem;
+}
+
+.stats-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 3rem;
+    justify-content: center;
+    align-content: center;
+    padding: 2rem 0rem;
+    background-color: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(40px);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stats-card h2 {
+    font-size: 7rem;
+    color:  white;
+}
+
+.stats-card p {
+    color: white;
+    font-size: 1.5rem;
+}
+
+.solar-card {
+    background-image: url(Images/heroSolar.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.text-card {
+    background-color: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(40px);
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 2rem;
+}
+
+.text-card h2 {
+    font-size: 5rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.text-card p {
+    font-size: 1.5rem;
+}
+
+
+/** -- Mission Section -- */
+
+.mission-section {
+    padding: 10rem 7rem 10rem 7rem;
+    
+}
+
+.mission-section h2 {
+    font-size: 5rem;
+    font-weight: 400;
+}
+
+.mission-section p {
+    font-size: 3rem;
+    margin-bottom: 5rem;
+    color: rgb(92, 92, 92);
+}
+
+.mission-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.mission-text-card h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.mission-text-card button {
+    padding: 1.5rem 3rem;
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    background-color: rgb(0, 132, 255);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.mission-text-card p {
+    font-size: 1.5rem;
+    margin-bottom: 3rem;
+    color: rgb(92, 92, 92);
+}
+
+.mission-img-card {
+    background-image: url(Images/solarPanels2.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.mission-text-card {
+    padding: 7rem 1rem;
+}
+
+/** -- Solution Section -- */
+
+.solution-section {
+    padding: 10rem 7rem 10rem 7rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(Images/turbineBeach.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.548) , rgba(0, 0, 0, 0.548)), url(Images/heroImage.jpg);
+}
+
+.solution-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+.solution-text h2 {
+    font-size: 5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.solution-text p {
+    font-size: 2rem;
+    width: 50%;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.solution-text button {
+    padding: 1.5rem 3rem;
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    background-color: white;
+    color: rgb(0, 132, 255);
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 15rem;
+}
+
+.solution-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;
+    
+}
+
+.solution-card {
+    display: grid;
+    grid-template-columns: 0.6fr 0.4fr;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(50px);
+    background-color: rgba(255, 255, 255, 0.11);
+    border-radius: 5px;
+}
+
+.solution-card-text {
+    color: white;
+}
+
+.solution-card-text h3 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.solution-card-text p {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    color: rgba(255, 255, 255, 0.534);
+}
+
+.solution-card-text button{
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.151);
+    padding: 1rem 2rem;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+
+.solution-card-img1 {
+    background-image: url(Images/turbineMaintenance.jpg);
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+}
+
+.solution-card-img2 {
+    background-image: url(Images/solarPanels3.jpg);
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+}
+
+.solution-card-img3 {
+    background-image: url(Images/solarProgram.jpg);
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+}
+
+/** -- Testimonial Section -- */
+
+.testimonial-section {
+    padding: 10rem 7rem 0rem 7rem;
+}
+
+.testimonial-title h2{
+    font-size: 5rem;
+    font-weight: 500;
+}
+
+.testimonial-title p{
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 5rem;
+    color: rgb(92, 92, 92);
+}
+
+.testimonial-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.testimonial-card {
+    padding: 2rem 2rem;
+    background-image: linear-gradient(to right, rgba(94, 191, 255, 0.151) , rgba(255, 255, 255, 0));
+    border-radius: 5px;
+}
+
+.testimonial-card h3{
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.testimonial-card p:first-of-type {
+    color: rgba(0, 0, 0, 0.534);
+    margin-bottom: 3rem;
+}
+
+.testimonial-card p:nth-of-type(2) {
+    font-size: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.testimonial-img1 {
+    width: 50px;
+    height: 50px;
+    background-image: url(Images/headshot1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+
+.testimonial-img2 {
+    width: 50px;
+    height: 50px;
+    background-image: url(Images/headshot2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+
+.testimonial-img3 {
+    width: 50px;
+    height: 50px;
+    background-image: url(Images/headshot3.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+
+.testimonial-img4 {
+    width: 50px;
+    height: 50px;
+    background-image: url(Images/headshot4.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+
+
+/** -- Projects Section -- */
+
+.projects-section {
+    padding: 10rem 0rem 0rem 0rem;
+}
+
+.projects-title {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0rem 7rem;
+}
+
+.projects-title h2 {
+    font-size: 5rem;
+    font-weight: 500;
+}
+
+.projects-title p {
+    font-size: 2rem;
+    color: rgb(92, 92, 92);
+    margin-bottom: 3rem;
+    max-width: 70%;
+}
+
+.projects-card {
+    padding: 5rem 10rem;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.548) , rgba(0, 0, 0, 0.548)), url(Images/solarFields.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.projects-card-text {
+    margin-bottom: 15rem;
+}
+
+.projects-card-text h3 {
+    font-size: 5rem;
+    font-weight: 500;
+}
+
+.projects-card-text p {
+    width: 50%;
+    font-size: 1.5rem;
+}
+
+.project-card-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.p-c-stats ul{
+    list-style: disc;
+    font-size: 2rem;
+}
+
+.p-c-stats ul li:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.p-c-btn {
+    padding: 1.5rem 3rem;
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    background-color: white;
+    color: rgb(0, 132, 255);
+    border-radius: 10px;
+    border: none;
+}
+
+/** -- Footprint Section -- */
+.footprint-section {
+    padding: 10rem 7rem 10rem 7rem;
+}
+
+.footprint-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.footprint-text {
+    background-image: linear-gradient(to right, rgba(94, 191, 255, 0.356) , rgba(255, 255, 255, 0));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0rem 2rem;
+    border-radius: 5px 0px 0px 5px;
+}
+
+
+.footprint-text h3 {
+    font-size: 4rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.footprint-text p {
+    font-size: 2rem;
+    width: 90%;
+    font-weight: 400;
+    color: rgb(92, 92, 92);
+    margin-bottom: 7rem;
+}
+
+.footprint-text button {
+    padding: 1.5rem 3rem;
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    background-color: rgb(0, 132, 255);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.footprint-img {
+    background-image: url(Images/turbineMountains.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 400px;
+    border-radius: 0px 5px 5px 0px;
+}
+
+/** -- Learn More Section -- */
+
+.learn-more-section {
+    padding: 10rem 7rem 10rem 7rem;
+}
+
+.learn-more-title h2 {
+    font-size: 5rem;
+    font-weight: 500;
+}
+
+.learn-more-title p {
+    font-size: 2rem;
+    font-weight: 400;
+    width: 70%;
+    color: rgb(92, 92, 92);
+    margin-bottom: 5rem;
+}
+
+.learn-more-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;
+}
+
+.l-m-card-1-img, .l-m-card-2-img, .l-m-card-3-img {
+    height: 300px;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+}
+
+.l-m-card-1-img {
+    background-image: url(Images/solarRoof.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.l-m-card-2-img {
+    background-image: url(Images/turbineBeach.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.l-m-card-3-img {
+    background-image: url(Images/solarFields2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.l-m-card-text p {
+    color: rgb(92, 92, 92);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.l-m-card-text h3 {
+    font-size: 2.7rem;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+}
+
+.l-m-card-text button {
+    padding: 1rem 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    background-color: rgba(0, 132, 255, 0.562);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+/** -- Bottom Cards Section -- */
+.bottom-cards-section {
+    padding: 10rem 7rem 10rem 7rem;
+}
+
+.bottom-cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.bottom-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.bottom-card-logo {
+    margin-bottom: 30rem;
+}
+
+.bottom-card-1 {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.548) , rgba(0, 0, 0, 0.548)), url(Images/turbinePlains.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 2rem 2rem;
+    color: white;
+    border-radius: 5px;
+}
+
+.bottom-card-2 {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.548) , rgba(0, 0, 0, 0.548)), url(Images/solarFields2.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 2rem 2rem;
+    color: white;
+    border-radius: 5px;
+}
+
+.bottom-card-text h3 {
+    font-size: 3rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+}
+
+.bottom-card-text p {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+    width: 90%;
+}
+
+.bottom-card-text button {
+    padding: 1rem 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    background-color: rgb(0, 132, 255);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+/** -- Footer Section -- */
+
+footer {
+    padding: 10rem 7rem 10rem 7rem;
+    background-color: rgb(206, 231, 255);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.footer-logo-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-logo p {
+    color: black;
+    font-weight: 500;
+}
+
+.footer-logo-div h2 {
+    font-size: 4rem;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.footer-extras h3 {
+    font-size: 3rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.footer-extras ul {
+    font-size: 2rem;
+    font-weight: 400;
+    color: rgb(92, 92, 92);
+}
+
+.footer-extras ul li:not(:last-child) {
+  margin-bottom: 1rem;
+}
+
+

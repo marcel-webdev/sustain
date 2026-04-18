@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/** -- links to other css files **/
+@import url(layout.css);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+
+
+ /*? ------- Responsive Design -------  */
+
+ @media (max-width: 75rem) {
+    html {
+        font-size: 50%;
+    }
+ }
+
+ @media (max-width: 62.5rem) {
+    html {
+        font-size: 43.75%;
+    }
+
+    .stats-card h2 {
+        font-size: 5rem;
+    }
+
+    .text-card h2 {
+        font-size: 4rem;
+    }
+
+    /** -- Solution Section -- */
+    .solution-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .solution-text p {
+        width: 70%;
+    }
+
+ }
+
+  @media (max-width: 50rem) {
+    .hero-text h1 {
+        font-size: 5rem;
+    }
+
+    .hideOnMobile {
+        display: none;
+    }
+    .openSidebar {
+        display: block;
+    }
+
+    .hero-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /** -- Mission Section -- */
+
+    .mission-cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .mission-img-card {
+        height: 250px;
+    }
+
+    .mission-text-card {
+        padding: 5rem 1rem;
+    }
+
+    /** -- Solution Section -- */
+    .solution-cards {
+        grid-template-columns: 1fr;
+    }
+
+    /** -- Testimonials Section -- */
+    .testimonial-cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+
+    /** -- Projects Section -- */
+
+    .projects-card {
+        padding: 5rem 5rem;
+    }
+
+    .projects-title p {
+        max-width: 90%;
+    }
+
+    .projects-card-text p {
+        width: 70%;
+    }
+
+    .projects-title {
+        padding: 0rem 5rem;
+    }
+
+    /** -- Footprint Section -- */
+    .footprint-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        row-gap: 5rem;
+    }
+
+    .footprint-text {
+        background-image: none;
+        border-radius: 0px 0px 0px 0px
+    }
+
+    .footprint-text p {
+        margin-bottom: 3rem;
+    }
+
+    .footprint-img {
+        border-radius: 0px 0px 0px 0px
+    }
+
+    /** -- Learn More Section -- */
+    .learn-more-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /** -- Bottom Cards Section -- */
+
+    .bottom-cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    /** -- Footer Section -- */
+    .footer-container {
+        grid-template-columns: 1fr;
+        row-gap: 5rem;
+    }
+
+    .footer-logo {
+        margin-bottom: 5rem;
+    }
+  }
+
+   @media (max-width: 37.5rem) {
+    .hero-section {
+        padding: 2rem 5rem 5rem 5rem;
+    }
+    .hero-text h1 {
+        width: 90%;
+        font-size: 4rem;
+    }
+
+    .hero-text p {
+        margin-bottom: 5rem;
+        width: 80%;
+    }
+
+    .hero-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .text-card {
+        height: 150px;
+    }
+
+    .solar-card {
+        height: 150px;
+    }
+
+    /** -- Mission Section -- */
+
+    .mission-section {
+        padding: 5rem 2rem 5rem 2rem;
+    }
+
+    /** -- Solution Section -- */
+    .solution-section {
+        padding: 5rem 2rem 5rem 2rem;
+    }
+
+    .solution-text p {
+        width: 90%;
+    }
+
+    /** -- Testimonials Section -- */
+
+    .testimonial-section {
+        padding: 5rem 2rem 5rem 2rem;
+    }
+    .testimonial-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    /** -- Footprint Section -- */
+    .footprint-section {
+        padding: 5rem 2rem 5rem 2rem;
+    }
+
+    .footprint-img {
+        height: 300px;
+    }
+
+    /** -- Learn More Section -- */
+    .learn-more-section {
+        padding: 5rem 2rem 5rem 2rem;
+    }
+    .learn-more-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .learn-more-title p {
+        width: 90%;
+    }
+
+    /** -- Bottom Cards Section -- */
+
+    .bottom-cards-section {
+        padding: 5rem 2rem 5rem 2rem;
+    }
+
+    /** -- Footer Section -- */
+
+    footer {
+        padding: 5rem 2rem 5rem 2rem;
+    }
+
+   }
+
